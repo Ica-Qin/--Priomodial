@@ -10,15 +10,24 @@ We are trying to recall our human beings' devotion to nature while sharing it in
 
 As Chinese artists and designers, we also hope that this can contribute to visitors' feelings and understanding of Chinese culture and aesthetics, and help build our cultural confidence. Moreover, it would give everyone a sense of our original link with nature and the desire to appreciate non-human creatures.
 
-![title page](https://git.arts.ac.uk/23014796/Responsive-Environments-Blog-2024/assets/1264/9d141d05-58d0-4b20-862c-0d9f7b64c349)
+![title page](https://github.com/user-attachments/assets/82ed173c-384d-420d-84f5-b488fefb738b)
+
 
 ---
 ## Video Demonstration
 ### Original Version
 
-https://git.arts.ac.uk/23014796/Responsive-Environments-Blog-2024/assets/1264/8d4b8cb3-7c69-49fd-9c3c-3f5bb009ae9e
+
+
+https://github.com/user-attachments/assets/3659554f-bd14-4a4a-b1b6-222d09aa6dee
+
+
 
 ### Developed Version in the Exhibition
+
+
+https://github.com/user-attachments/assets/64cd7f04-07a9-4df6-a078-d5df006efe35
+
 
 
 
@@ -33,6 +42,7 @@ https://git.arts.ac.uk/23014796/Responsive-Environments-Blog-2024/assets/1264/8d
 
 We developed the project on picking up 3 stories from the Chinese myths, and Xueyi drew the 4 image we use in procreate.
 
+![process01](https://github.com/user-attachments/assets/08a2c9a6-eb0a-4003-a927-0c062809f500)
 
 
 **Controller: Leap Motion (Xinru Xie & Haoqing Yan)**
@@ -43,6 +53,7 @@ We use LeapMotion as the input device to catch the visitors' hand movements, in 
 
 The raw image was changed to live2D moving gifs in AE, and then loaded in TD to add special effects.
 
+![process02](https://github.com/user-attachments/assets/5d38dbd0-fab5-45c1-87fb-7829a3ab0559)
 
 
 ### Item on which we do projection mapping (Peiyang Qin):
@@ -52,6 +63,7 @@ The theatre stage on which we do projection mapping was fully handmade, using ir
 **Materials:**
 Iron Wires, Mosquito Net, Used Bed Sheet
 
+![process03](https://github.com/user-attachments/assets/bb2787ea-adf8-4857-b6d3-a593e4f99361)
 
 
 ---
